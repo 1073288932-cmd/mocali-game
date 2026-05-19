@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>摩擦力跳一跳</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="stage-wrap" aria-label="摩擦力跳一跳游戏区域">
+        <canvas id="game" width="960" height="540"></canvas>
+        <div class="touch-pad" id="touchPad">
+          <span id="touchHint">按住空格或长按画面蓄力，松开跳跃</span>
+        </div>
+      </section>
+
+      <aside class="panel" aria-label="游戏信息">
+        <div class="brand">
+          <span class="mark">F</span>
+          <div>
+            <h1>摩擦力跳一跳</h1>
+            <p>越光滑，落地后滑得越远</p>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div>
+            <span>得分</span>
+            <strong id="score">0</strong>
+          </div>
+          <div>
+            <span>最好</span>
+            <strong id="best">0</strong>
+          </div>
+        </div>
+
+        <div class="meter-card">
+          <div class="meter-title">
+            <span>蓄力</span>
+            <strong id="powerText">准备</strong>
+          </div>
+          <div class="meter">
+            <span id="powerBar"></span>
+          </div>
+        </div>
+
+        <div class="surface-card">
+          <p>目标接触面</p>
+          <strong id="surfaceName">木板</strong>
+          <span id="surfaceHint">滑行距离适中</span>
+        </div>
+
+        <div class="legend" aria-label="接触面滑行规律">
+          <div>
+            <span class="swatch towel"></span>
+            <strong>毛巾</strong>
+            <small>几乎停住</small>
+          </div>
+          <div>
+            <span class="swatch cotton"></span>
+            <strong>棉布</strong>
+            <small>滑一点点</small>
+          </div>
+          <div>
+            <span class="swatch wood"></span>
+            <strong>木板</strong>
+            <small>滑一段</small>
+          </div>
+          <div>
+            <span class="swatch glass"></span>
+            <strong>玻璃板</strong>
+            <small>滑得最远</small>
+          </div>
+        </div>
+
+        <button id="restart" type="button" aria-label="重新开始">
+          <span aria-hidden="true">↻</span>
+          重新开始
+        </button>
+      </aside>
+    </main>
+
+    <script src="./game.js"></script>
+  </body>
+</html>
